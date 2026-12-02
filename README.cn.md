@@ -14,11 +14,11 @@ x install hugo
 
 ## 代码洞察
 
-合计: **198,173** 行代码（覆盖前 5 种语言、共 **1072** 个文件）。
+合计: **198,287** 行代码（覆盖前 5 种语言、共 **1072** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 177,311 | 26,740 | 31,564 | 916 |
+| Go | 177,425 | 26,731 | 31,573 | 916 |
 | Yaml | 5,600 | 32 | 43 | 6 |
 | Html | 4,693 | 0 | 355 | 122 |
 | JavaScript | 4,116 | 371 | 347 | 25 |
@@ -26,13 +26,13 @@ x install hugo
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.9 / 10**
+总评分: **5.7 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (4/10) — Found 10/24 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
 
@@ -42,59 +42,59 @@ x install hugo
 
 ## 发布
 
-- **最新版本**: `v0.170.1` (2026-11-17)
-- **最近提交**: 2026-11-27
+- **最新版本**: `v0.171.0` (2026-11-30)
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 26 个
 
 ## 流行度
 
-- **Star**: 90,599 · **Fork**: 8,584 · **开放 issue**: 8,338 · **贡献者**: 866
+- **Star**: 90,620 · **Fork**: 8,593 · **开放 issue**: 8,343 · **贡献者**: 867
 
 ## 累计统计
 
-- **发布数**: 387 · **已合并 PR**: 3668 · **开放 PR**: 38 · **已关闭 issue**: 8157 · **开放 issue**: 181 · **提交数**: 10129
+- **发布数**: 388 · **已合并 PR**: 3673 · **开放 PR**: 40 · **已关闭 issue**: 8160 · **开放 issue**: 183 · **提交数**: 10136
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 55 | 16 | 38 | 9 | 83 |
-| last60d | 2026-10-01 | 4 | 100 | 23 | 61 | 20 | 176 |
-| 90d | 2026-09-01 | 6 | 160 | 28 | 90 | 24 | 262 |
-| last180d | 2026-06-03 | 12 | 273 | 34 | 160 | 37 | 423 |
-| 360d | 2025-12-05 | 40 | 575 | 34 | 383 | 63 | 924 |
-| last720d | 2024-12-10 | 83 | 1010 | 37 | 782 | 93 | 1423 |
+| 30d | 2026-11-02 | 3 | 57 | 18 | 38 | 11 | 93 |
+| last60d | 2026-10-03 | 5 | 104 | 23 | 64 | 20 | 186 |
+| 90d | 2026-09-03 | 7 | 158 | 30 | 89 | 25 | 272 |
+| last180d | 2026-06-05 | 13 | 273 | 36 | 157 | 39 | 433 |
+| 360d | 2025-12-07 | 41 | 580 | 36 | 385 | 65 | 934 |
+| last720d | 2024-12-12 | 84 | 1010 | 39 | 779 | 95 | 1423 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [hugo_0.170.1_checksums.txt](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_checksums.txt) | 2.5 KiB | `other` |
-| [hugo_0.170.1_darwin-universal.pkg](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_darwin-universal.pkg) | 39.4 MiB | `native/darwin/x64` |
-| [hugo_0.170.1_dragonfly-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_dragonfly-amd64.tar.gz) | 20.2 MiB | `native/linux/x64` |
-| [hugo_0.170.1_freebsd-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_freebsd-amd64.tar.gz) | 20.2 MiB | `native/linux/x64` |
-| [hugo_0.170.1_Linux-64bit.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_Linux-64bit.tar.gz) | 20.3 MiB | `native/unknown` |
-| [hugo_0.170.1_linux-amd64.deb](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_linux-amd64.deb) | 21.2 MiB | `native/linux/x64` |
-| [hugo_0.170.1_linux-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_linux-amd64.tar.gz) | 20.3 MiB | `native/linux/x64` |
-| [hugo_0.170.1_linux-arm.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_linux-arm.tar.gz) | 18.9 MiB | `native/linux/arm` |
-| [hugo_0.170.1_linux-arm64.deb](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_linux-arm64.deb) | 19.5 MiB | `native/linux/arm64` |
-| [hugo_0.170.1_linux-arm64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_linux-arm64.tar.gz) | 18.7 MiB | `native/linux/arm64` |
-| [hugo_0.170.1_netbsd-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_netbsd-amd64.tar.gz) | 20.2 MiB | `native/linux/x64` |
-| [hugo_0.170.1_openbsd-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_openbsd-amd64.tar.gz) | 20.2 MiB | `native/linux/x64` |
-| [hugo_0.170.1_solaris-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_solaris-amd64.tar.gz) | 20.3 MiB | `native/linux/x64` |
-| [hugo_0.170.1_windows-amd64.zip](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_windows-amd64.zip) | 21.5 MiB | `native/win/x64` |
-| [hugo_0.170.1_windows-arm64.zip](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_windows-arm64.zip) | 19.7 MiB | `native/win/arm64` |
-| [hugo_extended_0.170.1_Linux-64bit.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_extended_0.170.1_Linux-64bit.tar.gz) | 20.3 MiB | `native/unknown` |
-| [hugo_extended_0.170.1_linux-amd64.deb](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_extended_0.170.1_linux-amd64.deb) | 21.2 MiB | `native/linux/x64` |
-| [hugo_extended_0.170.1_linux-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_extended_0.170.1_linux-amd64.tar.gz) | 20.3 MiB | `native/linux/x64` |
-| [hugo_extended_0.170.1_linux-arm64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_extended_0.170.1_linux-arm64.tar.gz) | 18.7 MiB | `native/linux/arm64` |
-| [hugo_extended_0.170.1_windows-amd64.zip](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_extended_0.170.1_windows-amd64.zip) | 21.5 MiB | `native/win/x64` |
-| [hugo_withdeploy_0.170.1_darwin-universal.pkg](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_withdeploy_0.170.1_darwin-universal.pkg) | 55.9 MiB | `native/darwin/x64` |
-| [hugo_withdeploy_0.170.1_linux-amd64.deb](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_withdeploy_0.170.1_linux-amd64.deb) | 30.2 MiB | `native/linux/x64` |
-| [hugo_withdeploy_0.170.1_linux-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_withdeploy_0.170.1_linux-amd64.tar.gz) | 28.9 MiB | `native/linux/x64` |
-| [hugo_withdeploy_0.170.1_linux-arm64.deb](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_withdeploy_0.170.1_linux-arm64.deb) | 27.6 MiB | `native/linux/arm64` |
-| [hugo_withdeploy_0.170.1_linux-arm64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_withdeploy_0.170.1_linux-arm64.tar.gz) | 26.5 MiB | `native/linux/arm64` |
-| [hugo_withdeploy_0.170.1_windows-amd64.zip](https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_withdeploy_0.170.1_windows-amd64.zip) | 30.7 MiB | `native/win/x64` |
+| [hugo_0.171.0_checksums.txt](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_checksums.txt) | 2.5 KiB | `other` |
+| [hugo_0.171.0_darwin-universal.pkg](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_darwin-universal.pkg) | 39.5 MiB | `native/darwin/x64` |
+| [hugo_0.171.0_dragonfly-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_dragonfly-amd64.tar.gz) | 20.3 MiB | `native/linux/x64` |
+| [hugo_0.171.0_freebsd-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_freebsd-amd64.tar.gz) | 20.3 MiB | `native/linux/x64` |
+| [hugo_0.171.0_Linux-64bit.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_Linux-64bit.tar.gz) | 20.4 MiB | `native/unknown` |
+| [hugo_0.171.0_linux-amd64.deb](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-amd64.deb) | 21.2 MiB | `native/linux/x64` |
+| [hugo_0.171.0_linux-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-amd64.tar.gz) | 20.4 MiB | `native/linux/x64` |
+| [hugo_0.171.0_linux-arm.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-arm.tar.gz) | 19.0 MiB | `native/linux/arm` |
+| [hugo_0.171.0_linux-arm64.deb](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-arm64.deb) | 19.6 MiB | `native/linux/arm64` |
+| [hugo_0.171.0_linux-arm64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-arm64.tar.gz) | 18.8 MiB | `native/linux/arm64` |
+| [hugo_0.171.0_netbsd-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_netbsd-amd64.tar.gz) | 20.3 MiB | `native/linux/x64` |
+| [hugo_0.171.0_openbsd-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_openbsd-amd64.tar.gz) | 20.3 MiB | `native/linux/x64` |
+| [hugo_0.171.0_solaris-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_solaris-amd64.tar.gz) | 20.3 MiB | `native/linux/x64` |
+| [hugo_0.171.0_windows-amd64.zip](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_windows-amd64.zip) | 21.6 MiB | `native/win/x64` |
+| [hugo_0.171.0_windows-arm64.zip](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_windows-arm64.zip) | 19.8 MiB | `native/win/arm64` |
+| [hugo_extended_0.171.0_Linux-64bit.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_Linux-64bit.tar.gz) | 20.4 MiB | `native/unknown` |
+| [hugo_extended_0.171.0_linux-amd64.deb](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_linux-amd64.deb) | 21.2 MiB | `native/linux/x64` |
+| [hugo_extended_0.171.0_linux-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_linux-amd64.tar.gz) | 20.4 MiB | `native/linux/x64` |
+| [hugo_extended_0.171.0_linux-arm64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_linux-arm64.tar.gz) | 18.8 MiB | `native/linux/arm64` |
+| [hugo_extended_0.171.0_windows-amd64.zip](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_windows-amd64.zip) | 21.6 MiB | `native/win/x64` |
+| [hugo_withdeploy_0.171.0_darwin-universal.pkg](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_darwin-universal.pkg) | 56.1 MiB | `native/darwin/x64` |
+| [hugo_withdeploy_0.171.0_linux-amd64.deb](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_linux-amd64.deb) | 30.3 MiB | `native/linux/x64` |
+| [hugo_withdeploy_0.171.0_linux-amd64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_linux-amd64.tar.gz) | 29.0 MiB | `native/linux/x64` |
+| [hugo_withdeploy_0.171.0_linux-arm64.deb](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_linux-arm64.deb) | 27.7 MiB | `native/linux/arm64` |
+| [hugo_withdeploy_0.171.0_linux-arm64.tar.gz](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_linux-arm64.tar.gz) | 26.6 MiB | `native/linux/arm64` |
+| [hugo_withdeploy_0.171.0_windows-amd64.zip](https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_windows-amd64.zip) | 30.8 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -105,4 +105,4 @@ hugo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T06:15:54Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T20:09:49Z._
