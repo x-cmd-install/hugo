@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2555,
       "digest": "sha256:9b1f3338c1021f27ce98352717430eff706acce30e2ac50bf8a8172ac7d08e33",
-      "download_count": 48648,
+      "download_count": 59720,
       "created_at": "2026-11-30T14:41:37Z",
       "updated_at": "2026-11-30T14:41:37Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 41468806,
       "digest": "sha256:432d5077cbc728e003b0b129aa4b36dc5ed6d1dff5649701ffaac2ba474e869a",
-      "download_count": 496,
+      "download_count": 566,
       "created_at": "2026-11-30T14:41:33Z",
       "updated_at": "2026-11-30T14:41:35Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_darwin-universal.pkg"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 21310885,
       "digest": "sha256:3fd10e498ce25c66fdccb7d995be70073aaa0dd7e13ff64c17b11fbdf1603b18",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-11-30T14:41:32Z",
       "updated_at": "2026-11-30T14:41:33Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_freebsd-amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 21361510,
       "digest": "sha256:1529ee0f88812ade2f8b3dbea82f5947e39af2e95e1d68b2c184deb066180150",
-      "download_count": 1054,
+      "download_count": 1332,
       "created_at": "2026-11-30T14:41:30Z",
       "updated_at": "2026-11-30T14:41:31Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_Linux-64bit.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 22255806,
       "digest": "sha256:6b1413e87fb2fbb482f172546f7adf869ee5701a736249b01d5d95da4243453a",
-      "download_count": 447,
+      "download_count": 553,
       "created_at": "2026-11-30T14:41:35Z",
       "updated_at": "2026-11-30T14:41:36Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-amd64.deb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 21361510,
       "digest": "sha256:1529ee0f88812ade2f8b3dbea82f5947e39af2e95e1d68b2c184deb066180150",
-      "download_count": 5996,
+      "download_count": 7324,
       "created_at": "2026-11-30T14:41:30Z",
       "updated_at": "2026-11-30T14:41:31Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 19916942,
       "digest": "sha256:23e9eb22658a0ca434526e18fb635ebfee7eac1d92f7da3117f6760fad2df3cb",
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2026-11-30T14:41:32Z",
       "updated_at": "2026-11-30T14:41:33Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-arm.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 20513456,
       "digest": "sha256:f7f5562f3b45ca304dad0cca730e4f4cc0d7fef7a104ade3014c6a2cc05188b8",
-      "download_count": 59,
+      "download_count": 60,
       "created_at": "2026-11-30T14:41:35Z",
       "updated_at": "2026-11-30T14:41:36Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-arm64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 19711051,
       "digest": "sha256:73721007354eb6f56ea8945d48b7b9020c29f2a61436d24913dfd93cdd896741",
-      "download_count": 237,
+      "download_count": 254,
       "created_at": "2026-11-30T14:41:30Z",
       "updated_at": "2026-11-30T14:41:31Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_linux-arm64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 21295393,
       "digest": "sha256:144fea2c43a7ce76e607daac9a111f2f09771e5c3e2369ffeac7390824f7aff5",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-11-30T14:41:32Z",
       "updated_at": "2026-11-30T14:41:33Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_netbsd-amd64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 21314428,
       "digest": "sha256:3c28177960ee50d08a04c18968a3761ed715d0726fc00c66ad30346efa63091c",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-11-30T14:41:32Z",
       "updated_at": "2026-11-30T14:41:33Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_openbsd-amd64.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 22648226,
       "digest": "sha256:dfb3ce650476a9dd310f3a0a46af48e57842c7f19460bf2d5d17e023fe12b21f",
-      "download_count": 964,
+      "download_count": 1056,
       "created_at": "2026-11-30T14:41:33Z",
       "updated_at": "2026-11-30T14:41:35Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_windows-amd64.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 20756372,
       "digest": "sha256:2c7ba970cf14179e7c78396a1a0fa3de0dd1cb8d24747f4b14fce076e24ab7ca",
-      "download_count": 132,
+      "download_count": 143,
       "created_at": "2026-11-30T14:41:35Z",
       "updated_at": "2026-11-30T14:41:36Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_windows-arm64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 21361510,
       "digest": "sha256:1529ee0f88812ade2f8b3dbea82f5947e39af2e95e1d68b2c184deb066180150",
-      "download_count": 2132,
+      "download_count": 2801,
       "created_at": "2026-11-30T14:41:30Z",
       "updated_at": "2026-11-30T14:41:31Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_Linux-64bit.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 22255806,
       "digest": "sha256:6b1413e87fb2fbb482f172546f7adf869ee5701a736249b01d5d95da4243453a",
-      "download_count": 2188,
+      "download_count": 2521,
       "created_at": "2026-11-30T14:41:35Z",
       "updated_at": "2026-11-30T14:41:36Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_linux-amd64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 21361510,
       "digest": "sha256:1529ee0f88812ade2f8b3dbea82f5947e39af2e95e1d68b2c184deb066180150",
-      "download_count": 57238,
+      "download_count": 69589,
       "created_at": "2026-11-30T14:41:30Z",
       "updated_at": "2026-11-30T14:41:31Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_linux-amd64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 19711051,
       "digest": "sha256:73721007354eb6f56ea8945d48b7b9020c29f2a61436d24913dfd93cdd896741",
-      "download_count": 208,
+      "download_count": 226,
       "created_at": "2026-11-30T14:41:30Z",
       "updated_at": "2026-11-30T14:41:31Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_linux-arm64.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 22648226,
       "digest": "sha256:dfb3ce650476a9dd310f3a0a46af48e57842c7f19460bf2d5d17e023fe12b21f",
-      "download_count": 1701,
+      "download_count": 1912,
       "created_at": "2026-11-30T14:41:33Z",
       "updated_at": "2026-11-30T14:41:35Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_extended_0.171.0_windows-amd64.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 58869820,
       "digest": "sha256:b3d574c681ffa4558acd294e51d6476113556e51374a3e521f6a4fb8084e27b0",
-      "download_count": 47,
+      "download_count": 51,
       "created_at": "2026-11-30T14:41:33Z",
       "updated_at": "2026-11-30T14:41:36Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_darwin-universal.pkg"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 31751310,
       "digest": "sha256:305401961a7ebfdd12d5890bc0e4d49b219d5e3f45f9cb3360ac5064282b6f46",
-      "download_count": 93,
+      "download_count": 144,
       "created_at": "2026-11-30T14:41:36Z",
       "updated_at": "2026-11-30T14:41:37Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_linux-amd64.deb"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 30374999,
       "digest": "sha256:9496cf422f39c8911fc983857f3b98f643e6e21c29f4d89cde2fbe53cf96c821",
-      "download_count": 172,
+      "download_count": 200,
       "created_at": "2026-11-30T14:41:33Z",
       "updated_at": "2026-11-30T14:41:35Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_linux-amd64.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 29043878,
       "digest": "sha256:edc7dc3eb8cdb9b322b94de13bfbf8eff9c4c9cedcac714b11124936f40ee9f2",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-30T14:41:36Z",
       "updated_at": "2026-11-30T14:41:38Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_linux-arm64.deb"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 32280530,
       "digest": "sha256:cd0d0bd4da9c3f0d91a2628c1424093e2d46714515f247904f87c2dc657f4feb",
-      "download_count": 105,
+      "download_count": 114,
       "created_at": "2026-11-30T14:41:35Z",
       "updated_at": "2026-11-30T14:41:37Z",
       "browser_download_url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_windows-amd64.zip"
