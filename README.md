@@ -14,11 +14,11 @@ x install hugo
 
 ## Code insight
 
-Total: **252,128** lines of code across **1157** files in the top 5 languages.
+Total: **252,186** lines of code across **1157** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 207,748 | 27,138 | 33,011 | 965 |
+| Go | 207,806 | 27,140 | 33,019 | 965 |
 | JavaScript | 27,585 | 1,862 | 1,530 | 61 |
 | Yaml | 5,600 | 32 | 43 | 6 |
 | Html | 4,701 | 0 | 355 | 122 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 90,675 · **Forks**: 8,532 · **Open issues**: 8,359 · **Contributors**: 871
+- **Stars**: 90,685 · **Forks**: 8,528 · **Open issues**: 8,360 · **Contributors**: 871
 
 ## Totals (cumulative)
 
-- **Releases**: 391 · **Merged PRs**: 3690 · **Open PRs**: 36 · **Closed issues**: 8169 · **Open issues**: 190 · **Commits**: 10167
+- **Releases**: 391 · **Merged PRs**: 3691 · **Open PRs**: 39 · **Closed issues**: 8170 · **Open issues**: 190 · **Commits**: 10168
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 6 | 62 | 11 | 41 | 18 | 109 |
-| last60d | 2026-10-10 | 8 | 112 | 19 | 69 | 26 | 207 |
-| 90d | 2026-09-10 | 9 | 157 | 25 | 91 | 31 | 292 |
-| last180d | 2026-06-12 | 14 | 275 | 32 | 158 | 46 | 468 |
-| 360d | 2025-12-14 | 44 | 591 | 32 | 390 | 72 | 971 |
-| last720d | 2024-12-19 | 85 | 1012 | 35 | 773 | 102 | 1432 |
+| 30d | 2026-11-10 | 6 | 58 | 14 | 40 | 18 | 111 |
+| last60d | 2026-10-11 | 8 | 113 | 22 | 69 | 26 | 209 |
+| 90d | 2026-09-11 | 9 | 155 | 28 | 90 | 31 | 294 |
+| last180d | 2026-06-13 | 14 | 276 | 35 | 159 | 44 | 470 |
+| 360d | 2025-12-15 | 44 | 591 | 35 | 390 | 72 | 973 |
+| last720d | 2024-12-20 | 85 | 1013 | 38 | 774 | 102 | 1430 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for hugo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T09:47:07Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T13:03:47Z._
