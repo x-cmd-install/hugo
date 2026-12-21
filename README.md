@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 90,781 · **Forks**: 8,535 · **Open issues**: 8,378 · **Contributors**: 872
+- **Stars**: 90,791 · **Forks**: 8,538 · **Open issues**: 8,382 · **Contributors**: 872
 
 ## Totals (cumulative)
 
-- **Releases**: 395 · **Merged PRs**: 3717 · **Open PRs**: 43 · **Closed issues**: 8186 · **Open issues**: 192 · **Commits**: 10212
+- **Releases**: 395 · **Merged PRs**: 3717 · **Open PRs**: 46 · **Closed issues**: 8186 · **Open issues**: 196 · **Commits**: 10212
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 8 | 68 | 14 | 41 | 15 | 142 |
-| last60d | 2026-10-21 | 11 | 119 | 26 | 77 | 26 | 245 |
-| 90d | 2026-09-21 | 13 | 167 | 32 | 99 | 31 | 324 |
-| last180d | 2026-06-23 | 16 | 296 | 38 | 165 | 46 | 525 |
-| 360d | 2025-12-25 | 45 | 597 | 39 | 389 | 74 | 997 |
-| last720d | 2024-12-30 | 88 | 1030 | 42 | 777 | 101 | 1464 |
+| 30d | 2026-11-21 | 8 | 64 | 16 | 37 | 19 | 142 |
+| last60d | 2026-10-22 | 11 | 119 | 29 | 77 | 30 | 245 |
+| 90d | 2026-09-22 | 13 | 165 | 35 | 98 | 35 | 324 |
+| last180d | 2026-06-24 | 16 | 295 | 41 | 163 | 50 | 525 |
+| 360d | 2025-12-26 | 45 | 596 | 42 | 388 | 78 | 997 |
+| last720d | 2024-12-31 | 87 | 1029 | 45 | 777 | 105 | 1459 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for hugo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T03:42:16Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T03:59:45Z._
