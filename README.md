@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.172.4` (2026-12-18)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 90,791 · **Forks**: 8,538 · **Open issues**: 8,382 · **Contributors**: 872
+- **Stars**: 90,820 · **Forks**: 8,483 · **Open issues**: 8,390 · **Contributors**: 872
 
 ## Totals (cumulative)
 
-- **Releases**: 395 · **Merged PRs**: 3717 · **Open PRs**: 46 · **Closed issues**: 8186 · **Open issues**: 196 · **Commits**: 10212
+- **Releases**: 395 · **Merged PRs**: 3719 · **Open PRs**: 44 · **Closed issues**: 8187 · **Open issues**: 203 · **Commits**: 10215
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 8 | 64 | 16 | 37 | 19 | 142 |
-| last60d | 2026-10-22 | 11 | 119 | 29 | 77 | 30 | 245 |
-| 90d | 2026-09-22 | 13 | 165 | 35 | 98 | 35 | 324 |
-| last180d | 2026-06-24 | 16 | 295 | 41 | 163 | 50 | 525 |
-| 360d | 2025-12-26 | 45 | 596 | 42 | 388 | 78 | 997 |
-| last720d | 2024-12-31 | 87 | 1029 | 45 | 777 | 105 | 1459 |
+| 30d | 2026-11-22 | 8 | 66 | 14 | 37 | 27 | 145 |
+| last60d | 2026-10-23 | 11 | 116 | 27 | 73 | 38 | 248 |
+| 90d | 2026-09-23 | 13 | 163 | 33 | 97 | 43 | 327 |
+| last180d | 2026-06-25 | 16 | 294 | 39 | 163 | 58 | 528 |
+| 360d | 2025-12-27 | 44 | 597 | 40 | 383 | 86 | 1000 |
+| last720d | 2025-01-01 | 87 | 1030 | 43 | 776 | 113 | 1461 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for hugo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T03:59:45Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T05:36:49Z._
