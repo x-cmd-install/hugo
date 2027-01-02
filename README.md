@@ -14,11 +14,11 @@ x install hugo
 
 ## Code insight
 
-Total: **260,684** lines of code across **1168** files in the top 5 languages.
+Total: **260,888** lines of code across **1170** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 215,903 | 27,881 | 33,949 | 976 |
+| Go | 216,107 | 27,920 | 33,981 | 978 |
 | JavaScript | 27,872 | 1,874 | 1,550 | 61 |
 | Yaml | 5,750 | 32 | 45 | 6 |
 | Html | 4,628 | 0 | 342 | 122 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.174.0` (2026-12-31)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 91,121 · **Forks**: 8,505 · **Open issues**: 8,443 · **Contributors**: 880
+- **Stars**: 91,120 · **Forks**: 8,509 · **Open issues**: 8,450 · **Contributors**: 880
 
 ## Totals (cumulative)
 
-- **Releases**: 399 · **Merged PRs**: 3756 · **Open PRs**: 43 · **Closed issues**: 8219 · **Open issues**: 224 · **Commits**: 10304
+- **Releases**: 399 · **Merged PRs**: 3757 · **Open PRs**: 49 · **Closed issues**: 8222 · **Open issues**: 228 · **Commits**: 10306
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 11 | 78 | 10 | 54 | 46 | 289 |
-| last60d | 2026-11-02 | 14 | 140 | 22 | 96 | 53 | 405 |
-| 90d | 2026-10-03 | 16 | 187 | 26 | 122 | 62 | 490 |
-| last180d | 2026-07-05 | 20 | 320 | 38 | 188 | 78 | 682 |
-| 360d | 2026-01-06 | 43 | 620 | 39 | 403 | 105 | 1162 |
-| last720d | 2025-01-11 | 91 | 1046 | 42 | 794 | 134 | 1525 |
+| 30d | 2026-12-03 | 11 | 78 | 16 | 55 | 49 | 292 |
+| last60d | 2026-11-03 | 14 | 141 | 27 | 98 | 58 | 408 |
+| 90d | 2026-10-04 | 16 | 188 | 32 | 124 | 67 | 493 |
+| last180d | 2026-07-06 | 20 | 316 | 43 | 190 | 83 | 685 |
+| 360d | 2026-01-07 | 42 | 621 | 45 | 406 | 109 | 1165 |
+| last720d | 2025-01-12 | 91 | 1046 | 48 | 797 | 138 | 1524 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for hugo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:25:35Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:53:59Z._
